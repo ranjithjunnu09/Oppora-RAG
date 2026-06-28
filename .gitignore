@@ -1,0 +1,37 @@
+# ─── Environment & Secrets ───────────────────────────────────────────────────
+.env
+
+# ─── Virtual Environment ─────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ─── Vector Databases ────────────────────────────────────────────────────────
+qdrant_db/
+chroma_db/
+
+# ─── Dataset & Fine-Tuning (internal use only) ───────────────────────────────
+queries.py
+generate_dataset.py
+generate_test_email.py
+dataset/
+
+# ─── Python Cache ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ─── Logs & Temp ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+
+# ─── OS Files ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
